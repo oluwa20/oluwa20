@@ -6,7 +6,7 @@ Full-stack software engineer: C# / ASP.NET Core backends, and Flutter and .NET M
 
 #### Shipped
 
-Six consumer apps I built at Teknikforce (2025–2026), all running on one .NET 10 backend I designed: one deployment, each app an independent module with its own database, auth and API.
+**Mobile apps.** A selection of the consumer apps I built at Teknikforce (2025–2026). They run on one .NET 10 backend I designed: one deployment, each app an independent module with its own database, auth and API.
 
 | App | What it does | Stack |
 |---|---|---|
@@ -17,7 +17,18 @@ Six consumer apps I built at Teknikforce (2025–2026), all running on one .NET 
 | [AllCalcs](https://teknikforceapps.in/allcalcs) | 2,000+ calculators plus an AI calculator builder | Flutter · SQLite · OpenAI |
 | [Wemia](https://teknikforceapps.in/wemia) | Women's health tracking with AI insights | Flutter · ASP.NET Core · OpenAI |
 
-Plus AI SaaS features (OpenAI, Gemini, ElevenLabs, Replicate, Twilio), payment webhooks and memberships, and 30+ product sites. Full list on my [portfolio](https://oluwa20.github.io/Portfolio/).
+**AI products.**
+- **Explaineroo**: turns a script into a finished animated explainer video (shot plan, visuals, music, animation). Sole developer · .NET MAUI Blazor · OpenAI · Gemini · ElevenLabs · Replicate · FFmpeg
+- **[Callsi](https://getcallsi.in/)**: AI voice-calling platform. Built the campaign dashboard, live lead calling, call records and team access · Blazor · Twilio · OpenAI
+- **[Voisi](https://getvoisi.in/)**: built the Voice Cleaner, background noise removal run as background jobs · ASP.NET Core · Replicate · AWS S3
+- **[Postifluence](https://getpostifluence.in/)**: website finder that enriches leads with contact details and drafts outreach with AI · ASP.NET Core MVC · OpenAI
+- **SellitPics**: AI image generation and search, uploads moved to AWS S3 with IAM access control
+
+**Platform and web.** A single membership portal across the product catalogue, JVZoo and PayKickStart payment webhooks with rebill handling, and 30+ product sites including the 2025 rebuild of [teknikforce.com](https://teknikforce.com/).
+
+**Other.** **NavAssist** (freelance): an Android app for visually impaired users, with on-device YOLOv8 obstacle detection, voice alerts and spoken directions · Flutter · TensorFlow Lite. **Codeweb Portal**: a school management system on ASP.NET MVC and EF Core (Codeweb Solutions, 2022–2025).
+
+Everything with screenshots and links: [portfolio](https://oluwa20.github.io/Portfolio/).
 
 #### Building
 
