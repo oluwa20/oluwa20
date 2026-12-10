@@ -24,7 +24,10 @@ Full-stack software engineer: C# / ASP.NET Core backends, and Flutter and .NET M
 - **[Postifluence](https://getpostifluence.in/)**: website finder that enriches leads with contact details and drafts outreach with AI · ASP.NET Core MVC · OpenAI
 - **SellitPics**: AI image generation and search, uploads moved to AWS S3 with IAM access control
 
-**Platform and web.** A single membership portal across the product catalogue, JVZoo and PayKickStart payment webhooks with rebill handling, and 30+ product sites including the 2025 rebuild of [teknikforce.com](https://teknikforce.com/).
+**Platform and payments.** OneMembership: a single premium membership portal that grants access across the whole [Teknikforce](https://teknikforce.com/) catalogue. Also JVZoo and PayKickStart payment webhooks with transaction logging and rebill handling across the product sites · ASP.NET Core MVC · MySQL.
+
+**Product sites and member areas.** I built and maintained the sales sites and member areas for 30+ Teknikforce SaaS products, and did the 2025 rebuild of [teknikforce.com](https://teknikforce.com/):
+[CloudFunnels](https://getcloudfunnels.com/) · [ShopFunnels](https://getshopfunnels.com/sales) · [Webira](https://webirapp.com/) · [CourseFunnels](https://getcoursefunnels.com/) · [Cohortia](https://getcohortia.com/) · [Helpira](https://helpiraapp.com/) · [PeopleBots](https://getpeoplebots.com/) · [Sendster](https://getsendster.com/) · [Vidscribe](https://vidscribeapp.com/) · [Vidko](https://getvidko.com/) · [TubeRankJeet](https://tuberankjeet.com/) · [Livecaster](https://getlivecaster.com/) · [Blogi](https://blogiapp.com/) · [Tarantula SEO](https://gettarantulaseo.com/) · [AdPlify](https://getadplify.com/) · [Pixci](https://getpixci.com/) · AI Collective · Articalize · Complyfi · Converti · Diggy Miner · Engagi · Freezur · Grupster · Leads2List · List Janitor · Logii · NoTempMails · Pinflux · Qroq · TubeTarget · Webinarloop · Writix
 
 **Other.** **NavAssist** (freelance): an Android app for visually impaired users, with on-device YOLOv8 obstacle detection, voice alerts and spoken directions · Flutter · TensorFlow Lite. **Codeweb Portal**: a school management system on ASP.NET MVC and EF Core (Codeweb Solutions, 2022–2025).
 
